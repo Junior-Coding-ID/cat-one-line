@@ -1,8 +1,8 @@
 # Describe Your Cat in One Line — v-next
 
 ![competition](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e.svg)
-![rank](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/Junior-Coding-ID/cat-one-line-v2/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/Junior-Coding-ID/cat-one-line-v2/reward.svg)
+![rank](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/Junior-Coding-ID/cat-one-line/rank.svg)
+![reward](https://make.fun/badge/u-jackxyz72-describe-your-cat-in-one-line-96d0b02e/Junior-Coding-ID/cat-one-line/reward.svg)
 
 One line that describes my cat — looks, behaviour, crimes and all — specific enough that no other cat could wear it.
 
